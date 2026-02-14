@@ -1,0 +1,24 @@
+[project]
+name = "property-scraper"
+version = "0.1.0"
+description = "Search Rightmove listings by postcode and fuzzy-match description terms"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.32.0",
+  "beautifulsoup4>=4.12.0",
+  "rapidfuzz>=3.10.0",
+  "lxml>=5.2.0",
+]
+
+[project.scripts]
+property-scraper = "property_scraper.main:main"
+
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+  "ruff>=0.6.0",
+]
