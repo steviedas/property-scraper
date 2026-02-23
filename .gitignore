@@ -18,3 +18,5 @@ alembic/__pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+data/
