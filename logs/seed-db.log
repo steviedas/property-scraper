@@ -1,0 +1,24 @@
+[2026-02-23 02:57:18] [INFO] seed-db-log start
+[2026-02-23 02:57:18] [INFO] START uv run property-scraper seed-postcodes --csv-dir data/postcodes --postcode-column Postcode
+Found 8 CSV file(s) in C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\east_midlands_postcodes.csv
+Ingesting file 'east_midlands_postcodes.csv' as group 'East Midlands' (175170 unique postcodes)
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\east_of_england_postcodes.csv
+Ingesting file 'east_of_england_postcodes.csv' as group 'East Of England' (252528 unique postcodes)
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\london_postcodes.csv
+Ingesting file 'london_postcodes.csv' as group 'London' (331981 unique postcodes)
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\north_east_postcodes.csv
+Ingesting file 'north_east_postcodes.csv' as group 'North East' (102044 unique postcodes)
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\north_west_postcodes.csv
+Ingesting file 'north_west_postcodes.csv' as group 'North West' (306260 unique postcodes)
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\south_east_postcodes.csv
+Ingesting file 'south_east_postcodes.csv' as group 'South East' (418264 unique postcodes)
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\west_midlands_postcodes.csv
+Ingesting file 'west_midlands_postcodes.csv' as group 'West Midlands' (203821 unique postcodes)
+Reading CSV: C:\Users\stevi\Documents\Repositories\property-scraper\data\postcodes\yorkshire_and_the_humber_postcodes.csv
+Ingesting file 'yorkshire_and_the_humber_postcodes.csv' as group 'Yorkshire And The Humber' (221466 unique postcodes)
+Loaded 8 postcode groups
+Loaded 2011534 postcodes into properties.postcodes
+Loaded 2047 outward codes into properties.outward_codes
+[2026-02-23 03:00:26] [INFO] DONE  uv run property-scraper seed-postcodes --csv-dir data/postcodes --postcode-column Postcode
+[2026-02-23 03:00:26] [INFO] seed-db-log complete

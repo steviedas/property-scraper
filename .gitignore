@@ -6,10 +6,12 @@ __pycache__/
 
 # Virtual envs
 .venv/
+.env
 
 # Tool caches
 .ruff_cache/
 .pytest_cache/
+alembic/__pycache__/
 
 # OS / editor
 .DS_Store

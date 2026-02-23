@@ -1,0 +1,33 @@
+[2026-02-23 02:56:46] [INFO] db-reset-log start
+[2026-02-23 02:56:46] [INFO] START docker compose down -v --remove-orphans
+ Container property-scraper-postgres  Stopping
+ Container property-scraper-postgres  Stopped
+ Container property-scraper-postgres  Removing
+ Container property-scraper-postgres  Removed
+ Network property-scraper_default  Removing
+ Volume property-scraper_postgres_data  Removing
+ Volume property-scraper_postgres_data  Removed
+ Network property-scraper_default  Removed
+[2026-02-23 02:56:47] [INFO] DONE  docker compose down -v --remove-orphans
+[2026-02-23 02:56:47] [INFO] START docker compose up -d
+ Network property-scraper_default  Creating
+ Network property-scraper_default  Created
+ Volume property-scraper_postgres_data  Creating
+ Volume property-scraper_postgres_data  Created
+ Container property-scraper-postgres  Creating
+ Container property-scraper-postgres  Created
+ Container property-scraper-postgres  Starting
+ Container property-scraper-postgres  Started
+[2026-02-23 02:56:47] [INFO] DONE  docker compose up -d
+[2026-02-23 02:56:47] [INFO] START wait for postgres readiness
+/var/run/postgresql:5432 - no response
+/var/run/postgresql:5432 - no response
+/var/run/postgresql:5432 - rejecting connections
+/var/run/postgresql:5432 - accepting connections
+[2026-02-23 02:56:52] [INFO] DONE  wait for postgres readiness
+[2026-02-23 02:56:52] [INFO] START uv run alembic upgrade head
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 20260222_0001, initial star-schema tables
+[2026-02-23 02:56:52] [INFO] DONE  uv run alembic upgrade head
+[2026-02-23 02:56:52] [INFO] db-reset-log complete
